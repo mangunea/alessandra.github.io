@@ -71,7 +71,7 @@ export const timeline = [
     text: 'Relevant Courses: IoT, Information Systems & Security, OO Programming, Enterprise Software Systems'
   },
   {
-    when: 'Work',
+    when: 'Part-Time Work',
     title: 'Registration Lead',
     place: 'Multisport Canada: April 2026 - Current',
     text: 'Applied organizational, problem-solving, and critical thinking skills in a fast-paced environment while balancing multiple responsibilities.',
