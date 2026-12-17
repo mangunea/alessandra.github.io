@@ -58,10 +58,6 @@ const featured = projects.filter((project) => project.featured)
           {profile.name}
         </h1>
         <p className="hero__tagline">{profile.tagline}</p>
-        <p className="status">
-          <span className="status__dot" aria-hidden="true" />
-          {profile.status}
-        </p>
         <div className="hero__actions">
           <a className="btn btn--solid" href="#/projects">
             View my projects

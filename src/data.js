@@ -4,7 +4,6 @@ export const profile = {
   greeting: 'hello, my name is',
   tagline:
     'I am currently a student studyding Cloud Computing at Sheridan college. I love being able to build web and cloud applications.',
-  status: 'Available for co-op',  
   role: 'Cloud computing student',
   year: '2026',
   photo: 'assets/headshot.jpg',
