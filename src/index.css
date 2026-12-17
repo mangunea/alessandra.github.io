@@ -1167,7 +1167,9 @@ button {
     font-size: 0.88rem;
   }
 
-  /* Terminal on the home page */
+  /* ------------------------------------------------------------------
+   Terminal on the home page
+------------------------------------------------------------------ */
 .shell {
   width: min(100%, 30rem);
   margin-top: 2rem;
@@ -1223,51 +1225,9 @@ button {
   }
 }
 
-  .hero__actions .btn {
-    width: 100%;
-  }
-
-  .hero__actions {
-    width: 100%;
-  }
-
-  .foot__actions .btn {
-    flex: 1 1 100%;
-  }
-
-  .folder-tab {
-    padding: 0 1.9rem 0 1rem;
-    font-size: 0.78rem;
-  }
-
-  .folder-tab__arrow {
-    display: none;
-  }
-}
-
-@media (max-width: 420px) {
-  .nav {
-    padding-left: 0.4rem;
-  }
-
-  .nav__logo {
-    display: none;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .view {
-    animation: none;
-  }
-
   .shell__cursor {
     animation: none;
   }
-
-  .btn,
-  .arrow-btn,
-  .fcard__paper,
-  .fcard__arrow {
-    transition: none;
-  }
+}
 }
