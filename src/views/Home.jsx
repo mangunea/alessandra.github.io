@@ -14,7 +14,7 @@ function scrollToContact() {
 }
 
 export default function Home() {
-  const featured = projects.slice(0, 4)
+const featured = projects.filter((project) => project.featured)
   const trackRef = useRef(null)
   // Whether the row is scrolled all the way to the left or right.
   const [edge, setEdge] = useState({ start: true, end: false })
@@ -73,9 +73,6 @@ export default function Home() {
       </section>
 
       <section className="featured" aria-labelledby="featured-title">
-        <h2 id="featured-title" className="featured__title hand">
-          check out some of my featured works!
-        </h2>
 
         <div className="featured__controls">
           <button

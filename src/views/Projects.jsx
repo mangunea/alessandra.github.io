@@ -40,10 +40,12 @@ export default function Projects() {
                     </li>
                   ))}
                 </ul>
-                <a className="btn btn--solid proj__link" href={project.href} target="_blank" rel="noreferrer">
-                  View on {project.linkLabel}
-                  <ExternalIcon />
-                </a>
+                {project.href && (
+                  <a className="btn btn--solid proj__link" href={project.href} target="_blank" rel="noreferrer">
+                    View on {project.linkLabel}
+                    <ExternalIcon />
+                  </a>
+                )}
               </div>
             </li>
           ))}
