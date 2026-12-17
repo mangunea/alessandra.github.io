@@ -21,6 +21,7 @@ export const about = {
   paragraphs: [
     'I’m a Bachelor of Computer Science student at Sheridan College, studying cloud computing, and I’m looking for a co-op placement. I like building things I can run and show people: a cat game in Godot and C#, my own version of Snake in Java, and this site, made with React and Vite. I’ve also taken part in a datathon, and I enjoy working with hardware like Arduinos.',
     'I like to stay organized, which helps in my roles as Registration Lead at Multisport Canada and VP and Treasurer of the Sheridan SFSA Club. Before that, I mentored elementary students with their homework through Big Brothers Big Sisters. Right now I’m studying AWS, Docker and GitHub Actions, and I already use GitHub Actions to deploy this site.',
+    'I am currently a student at Sheridan College purusing a Bachelor of Computer Science in Cloud Computing. I enjoy building things I can run and show people, like web applications, mini games and cloud solutions. I have also taken part in a datathon, and plan to do more! Working with hardware like Arduinos are also something I enjoy, and I am always looking for new opportunities to learn and grow as a developer. One main thing about me is that everything I touch must be organized!',
   ],
 
   facts: [
@@ -69,6 +70,7 @@ export const timeline = [
     title: 'Bachelor of Computer Science - Cloud Computing',
     place: 'Sheridan College',
     dates: 'Sept 2024 – April 2028',
+    image: '', 
     text: 'Relevant courses: Internet of Things, Information Systems and Security, OO Programming, Enterprise Software Systems',
   },
   {
@@ -76,6 +78,7 @@ export const timeline = [
     title: 'Registration Lead',
     place: 'Multisport Canada',
     dates: 'April 2026 – Current',
+    image: '', 
     text: 'Applied organizational, problem-solving, and critical thinking skills in a fast-paced environment while balancing multiple responsibilities.',
   },
   {
@@ -83,6 +86,7 @@ export const timeline = [
     title: 'VP & Treasurer',
     place: 'Sheridan College SFSA Club',
     dates: 'April 2025 – Current',
+    image: '', 
     text: 'Engaged with students during club events and recruitment activities, answering questions and encouraging participation.',
   },
   {
@@ -90,6 +94,7 @@ export const timeline = [
     title: 'Student Mentor',
     place: 'Big Brothers & Big Sisters of Halton and Hamilton',
     dates: 'Nov 2022 – May 2023',
+    image: '', 
     text: 'Supported elementary students with homework and academic projects, strengthening communication and problem-solving skills in regards to all school subjects.',
   },
 ]

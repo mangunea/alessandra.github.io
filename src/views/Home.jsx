@@ -1,23 +1,57 @@
+import { useEffect, useRef, useState } from 'react'
 import { profile, projects } from '../data.js'
-import Stickers from '../components/Stickers.jsx'
+import Terminal from '../components/Terminal.jsx'
 import Window from '../components/Window.jsx'
 import { ArrowIcon } from '../components/Icons.jsx'
 
 // Each featured folder cycles through these blues.
 const TONES = ['sky', 'blue', 'deep']
 
+const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
 function scrollToContact() {
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  document.getElementById('contact')?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' })
+  document.getElementById('contact')?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
 }
 
 export default function Home() {
   const featured = projects.slice(0, 4)
+  const trackRef = useRef(null)
+  // Whether the row is scrolled all the way to the left or right.
+  const [edge, setEdge] = useState({ start: true, end: false })
+
+  useEffect(() => {
+    const track = trackRef.current
+    if (!track) return undefined
+
+    const update = () =>
+      setEdge({
+        start: track.scrollLeft < 4,
+        end: track.scrollLeft + track.clientWidth >= track.scrollWidth - 4,
+      })
+
+    update()
+    track.addEventListener('scroll', update, { passive: true })
+    window.addEventListener('resize', update)
+    return () => {
+      track.removeEventListener('scroll', update)
+      window.removeEventListener('resize', update)
+    }
+  }, [])
+
+  // Move the row by one folder. direction is -1 (left) or 1 (right).
+  function slide(direction) {
+    const track = trackRef.current
+    const card = track.querySelector('.fcard')
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 24
+    track.scrollBy({
+      left: direction * (card.offsetWidth + gap),
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+    })
+  }
 
   return (
     <div className="home">
       <section className="hero" aria-labelledby="home-name">
-        <Stickers />
         <p className="hero__greeting hand">{profile.greeting}</p>
         <h1 id="home-name" className="hero__name">
           {profile.name}
@@ -35,13 +69,36 @@ export default function Home() {
             Contact me
           </button>
         </div>
+        <Terminal />
       </section>
 
       <section className="featured" aria-labelledby="featured-title">
         <h2 id="featured-title" className="featured__title hand">
-          here's some of the stuff I've made! 
+          check out some of my featured works!
         </h2>
-        <ul className="carousel" aria-label="Featured projects">
+
+        <div className="featured__controls">
+          <button
+            type="button"
+            className="arrow-btn arrow-btn--prev"
+            aria-label="Previous project"
+            aria-disabled={edge.start}
+            onClick={() => !edge.start && slide(-1)}
+          >
+            <ArrowIcon />
+          </button>
+          <button
+            type="button"
+            className="arrow-btn"
+            aria-label="Next project"
+            aria-disabled={edge.end}
+            onClick={() => !edge.end && slide(1)}
+          >
+            <ArrowIcon />
+          </button>
+        </div>
+
+        <ul ref={trackRef} className="carousel" aria-label="Featured projects">
           {featured.map((project, index) => (
             <li key={project.title} className="fcard" data-tone={TONES[index % TONES.length]}>
               <a className="fcard__link" href="#/projects">

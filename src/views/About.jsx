@@ -3,6 +3,7 @@ import Folder from '../components/Folder.jsx'
 import Polaroid from '../components/Polaroid.jsx'
 import { CheckIcon } from '../components/Icons.jsx'
 import { profile, about, skills, timeline } from '../data.js'
+import { asset } from '../utils.js'
 
 const TABS = [
   { id: 'intro', label: 'Introduction' },
@@ -61,12 +62,18 @@ function Skills() {
   )
 }
 
+// "Sheridan College" -> "SC". Used when an entry has no logo yet.
+const initials = (text) => text.match(/[A-Z]/g)?.slice(0, 2).join('') ?? ''
+
 function Experience() {
   return (
     <ol className="notes">
       {timeline.map((item) => (
         <li key={item.title} className="note">
           <span className="note__type">{item.type}</span>
+          <div className="note__logo" aria-hidden="true">
+            {item.image ? <img src={asset(item.image)} alt="" loading="lazy" /> : initials(item.place)}
+          </div>
           <h2 className="note__title">{item.title}</h2>
           <p className="note__place">{item.place}</p>
           <p className="note__dates">{item.dates}</p>
