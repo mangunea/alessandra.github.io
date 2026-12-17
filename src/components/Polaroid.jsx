@@ -18,18 +18,19 @@ export default function Polaroid({
   const [dragging, setDragging] = useState(false)
   const drag = useRef(null)
 
-  function onPointerDown(event) {
+   function onPointerDown(event) {
     if (!movable || event.pointerType === 'touch') return
     const board = event.currentTarget.parentElement.getBoundingClientRect()
+    const page = event.currentTarget.closest('.view').getBoundingClientRect()
     const rect = event.currentTarget.getBoundingClientRect()
     drag.current = {
       px: event.clientX,
       py: event.clientY,
       ox: pos.x,
       oy: pos.y,
-      // The furthest the photo may move while staying inside its board.
-      minX: pos.x + (board.left - rect.left),
-      maxX: pos.x + (board.right - rect.right),
+      // Sideways: anywhere across the page. Up and down: stay on the board.
+      minX: pos.x + (page.left - rect.left),
+      maxX: pos.x + (page.right - rect.right),
       minY: pos.y + (board.top - rect.top),
       maxY: pos.y + (board.bottom - rect.bottom),
     }

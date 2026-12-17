@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { profile, projects } from '../data.js'
-import Terminal from '../components/Terminal.jsx'
 import Window from '../components/Window.jsx'
+import MiniFolders from '../components/MiniFolders.jsx'
 import { ArrowIcon } from '../components/Icons.jsx'
 
 // Each featured folder cycles through these blues.
@@ -52,6 +52,7 @@ export default function Home() {
   return (
     <div className="home">
       <section className="hero" aria-labelledby="home-name">
+        <MiniFolders />
         <p className="hero__greeting hand">{profile.greeting}</p>
         <h1 id="home-name" className="hero__name">
           {profile.name}
@@ -69,7 +70,6 @@ export default function Home() {
             Contact me
           </button>
         </div>
-        <Terminal />
       </section>
 
       <section className="featured" aria-labelledby="featured-title">
