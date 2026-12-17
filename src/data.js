@@ -7,7 +7,7 @@ export const profile = {
   status: 'Available for co-op',  
   role: 'Cloud computing student',
   year: '2026',
-  photo: 'assets/portfoliopicture.jpg',
+  photo: 'assets/headshot.jpg',
   photoAlt: 'Portrait of Alessandra',
   email: 'alessandramangune@gmail.com',
   links: [
@@ -32,39 +32,30 @@ export const about = {
 }
 
 export const skills = [
-  { group: 'Languages', items: ['Python', 'Java', 'C++', 'C#', 'JavaScript', 'SQL', 'HTML/CSS'] },
+  { group: 'Languages', items: ['Python', 'Java', 'C++, C#', 'SQL', 'JS/HTML/CSS'] },
   {
     group: 'Frameworks & Libraries',
     items: [
-      'Spring Boot',
       '.NET',
-      'ASP.NET Web API',
-      'ASP.NET MVC',
-      'Entity Framework',
-      'FastAPI',
       'Flask',
       'React',
       'Node.js',
-      'Express',
       'boto3',
       'pandas',
-      'NumPy',
-      'libGDX',
-      'Godot',
     ],
   },
   {
     group: 'Cloud (AWS)',
-    items: ['Lambda', 'API Gateway', 'DynamoDB', 'CloudFormation', 'CloudWatch', 'EC2', 'S3', 'VPC'],
+    items: ['Lambda', 'API Gateway', 'DynamoDB', 'CloudFormation', 'CloudWatch', 'EC2/S3/VPC'],
   },
   {
     group: 'Containers & Databases',
-    items: ['Docker', 'Docker Compose', 'Kubernetes', 'MySQL', 'VirtualBox'],
+    items: ['Docker', 'Kubernetes', 'MySQL', 'VirtualBox'],
   },
   { group: 'Testing', items: ['NUnit', 'Unit Testing'] },
   {
     group: 'Version Control & CI/CD',
-    items: ['Git', 'GitHub', 'GitHub Actions (CI/CD)', 'Jira', 'Agile (Scrum)'],
+    items: ['Git, GitHub', 'GitHub Actions (CI/CD)', 'Jira', 'Agile (Scrum)'],
   },
   {
     group: 'Systems & Tools',
@@ -144,8 +135,8 @@ export const projects = [
     description:
       'A team-built marketplace for buying and selling elements of the periodic table, split into an API, a web application and tests.',
     stack: ['C#', '.NET', 'Entity Framework', 'Web API', 'MVC', 'NUnit'],
-    featured: false,
-    href: '',
+    featured: true,
+    href: 'https://github.com/mangunea/ElementMarketApp.git',
     linkLabel: 'GitHub',
     image: '',
     imageAlt: '',
@@ -157,10 +148,10 @@ export const projects = [
       'Built at the Sheridan Datathon: an interactive website that uses NASA astronomical datasets to investigate stars with characteristics similar to supernova progenitors.',
     stack: ['Python', 'pandas', 'Jupyter', 'Claude'],
     featured: true,
-    href: '',
-    linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    href: 'https://devpost.com/software/possible-future-evolution-of-stars',
+    linkLabel: 'Devpost',
+    image: 'assets/projectpic/starfate.png',
+    imageAlt: 'starfate image',
   },
   {
     category: 'Game Development',
@@ -179,7 +170,7 @@ export const projects = [
     title: 'Cat Game',
     description: 'A 2D cat game made in Godot with C#, where I learned a new engine to deliver a working game.',
     stack: ['Godot', 'C#', 'Krita'],
-    featured: true,
+    featured: false,
     href: 'https://github.com/mangunea/kitty-game-project',
     linkLabel: 'GitHub',
     image: '',
@@ -191,11 +182,11 @@ export const projects = [
     description:
       'An Arduino trash can programmed in C++ that opens automatically when someone approaches, a real-time sensing and response problem.',
     stack: ['C++', 'Arduino', 'IoT'],
-    featured: false,
-    href: '',
-    linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    featured: true,
+    href: 'https://drive.google.com/file/d/1Igr4CP2OL3Qj7gEap3q-V6C4B05eUJc2/view?usp=sharing',
+    linkLabel: 'GoogleDrive',
+    image: 'assets/projectpic/trashcan.png',
+    imageAlt: 'distance sensing trashcan',
   },
 ]
 
@@ -205,7 +196,7 @@ export const timeline = [
     title: 'Bachelor of Computer Science - Cloud Computing',
     place: 'Sheridan College',
     dates: 'Sept 2024 – May 2028',
-    image: '',
+    image: 'assets/logos/sheridanlogo.jpg',
     text: 'Relevant courses: Algorithms and Data Structures, Object-Oriented Programming, Software Design, Microservices, REST APIs, Distributed Systems, Debugging, Machine Learning',
   },
   {
@@ -213,7 +204,7 @@ export const timeline = [
     title: 'Registration Lead',
     place: 'Multisport Canada',
     dates: 'April 2026 – Current',
-    image: '',
+    image: 'assets/logos/multisportlogo.png',
     text: 'Managed end-to-end check-in for 200–500+ riders, keeping wait times low. Worked with staff and volunteers to resolve issues in real time while prioritizing competing tasks in a fast-paced environment.',
   },
   {
@@ -221,7 +212,7 @@ export const timeline = [
     title: 'VP & Treasurer',
     place: 'Sheridan Filipino Student Association (SFSA)',
     dates: 'April 2025 – Current',
-    image: '',
+    image: 'assets/logos/sfsalogo.png',
     text: 'Managed the club budget and expense tracking, and coordinated daily operations with the executive team to deliver events smoothly. Engaged with students at events and recruitment activities to grow participation.',
   },
   {
@@ -229,20 +220,21 @@ export const timeline = [
     title: 'Student Mentor',
     place: 'Big Brothers Big Sisters of Halton and Hamilton',
     dates: 'Nov 2022 – May 2023',
-    image: '',
+    image: 'assets/logos/bbbslogo.png',
     text: 'Supported elementary students with homework and projects, breaking problems into steps to build problem-solving skills. Adapted explanations to different learning needs and acted on feedback from program coordinators.',
   },
 ]
 
 //put photos in public/assets/playground/ and set image and imageAlt.
 export const playground = [
-  { title: 'Datathon', note: 'Event', image: '', imageAlt: '' },
-  { title: 'Arduino bench', note: 'Hardware', image: '', imageAlt: '' },
-  { title: 'Cat game sprites', note: 'Art', image: '', imageAlt: '' },
-  { title: 'Snake in libGDX', note: 'Game', image: '', imageAlt: '' },
+  { title: 'Sheridan Datathon', note: 'Event', image: 'assets/playgroundpcs/datathon.jpg', imageAlt: 'datathon picture' },
+  { title: 'Arduino LCD Display test', note: 'Hardware', image: 'assets/playgroundpcs/lcdscreen.png', imageAlt: 'lcd screen' },
+  { title: 'SFSA Club collab', note: 'Club', image: 'assets/playgroundpcs/clubcollab.jpg', imageAlt: 'club collab' },
+  { title: 'Sub 1hour 10km', note: 'Sport', image: 'assets/playgroundpcs/10km.jpg', imageAlt: '10km' },
+  { title: 'Best club award', note: 'Club', image: 'assets/playgroundpcs/bestclub.jpg', imageAlt: 'best club award' },
 ]
 
 export const contact = {
   title: 'Let’s connect!',
-  text: 'I am open to co-op, and open source collaboration. The fastest way to reach me is email.',
+  text: 'I am open to co-op, and open source collaboration. The fastest way to reach me is by email.',
 }
