@@ -23,7 +23,7 @@ export const about = {
   ],
   paragraphs: [
     'I’m a third-year Bachelor of Computer Science student at Sheridan College, specializing in cloud computing, and I’m looking for a co-op placement. I like building things I can run and show people: serverless APIs on AWS, containerized apps deployed with Docker, Kubernetes and GitHub Actions, and games in Godot and libGDX. I also took part in the Sheridan Datathon, and I enjoy working with hardware like Arduinos.',
-    'I like to stay organized, which helps in my roles as Registration Lead at Multisport Canada and VP and Treasurer of the Sheridan SFSA Club. Before that, I mentored elementary students with their homework through Big Brothers Big Sisters. This site is built with React and Vite and deployed with GitHub Actions.',
+    'I like to stay organized, which helps in my roles as Registration Lead at Multisport Canada and VP and Treasurer of the Sheridan SFSA Club. Before that, I mentored elementary students with their homework through Big Brothers Big Sisters.',
   ],
 
   facts: [
@@ -44,25 +44,19 @@ export const skills = [
       'React',
       'Node.js',
       'boto3',
-      'pandas',
     ],
   },
   {
     group: 'Cloud (AWS)',
-    items: ['Lambda', 'API Gateway', 'DynamoDB', 'CloudFormation', 'CloudWatch', 'EC2/S3/VPC'],
+    items: ['Lambda', 'API Gateway', 'DynamoDB', 'CloudFormation', 'EC2/S3/VPC'],
   },
   {
     group: 'Containers & Databases',
     items: ['Docker', 'Kubernetes', 'MySQL', 'VirtualBox'],
   },
-  { group: 'Testing', items: ['NUnit', 'Unit Testing'] },
   {
     group: 'Version Control & CI/CD',
     items: ['Git, GitHub', 'GitHub Actions (CI/CD)', 'Jira', 'Agile (Scrum)'],
-  },
-  {
-    group: 'Systems & Tools',
-    items: ['Linux (Fedora)', 'Gradle', 'VS Code', 'Visual Studio', 'Arduino IDE'],
   },
   {
     group: 'Professional',
@@ -203,7 +197,7 @@ export const timeline = [
     text: 'Relevant courses: Algorithms and Data Structures, Object-Oriented Programming, Software Design, Microservices, REST APIs, Distributed Systems, Debugging, Machine Learning',
   },
   {
-    type: 'Work',
+    type: 'Part-Time Work',
     title: 'Registration Lead',
     place: 'Multisport Canada',
     dates: 'April 2026 – Current',
