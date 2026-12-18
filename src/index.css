@@ -369,18 +369,22 @@ button {
 }
 
 .carousel {
-  --edge-pad: max(var(--gutter), calc((100vw - var(--page)) / 2 + var(--gutter)));
   display: flex;
   gap: 1.5rem;
-  padding: 1.5rem var(--edge-pad) 2.5rem;
+  padding: 1.5rem var(--gutter) 2.5rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-padding-inline: var(--edge-pad);
+  scroll-padding-inline: var(--gutter);
   scrollbar-width: none;
 }
 
-.carousel::-webkit-scrollbar {
-  display: none;
+/* Auto margins center the folders when they all fit, and let the row scroll from the left when they don't. */
+.carousel > :first-child {
+  margin-left: auto;
+}
+
+.carousel > :last-child {
+  margin-right: auto;
 }
 
 .featured__controls {
@@ -1071,43 +1075,24 @@ button {
 }
 
 /* ------------------------------------------------------------------
-   Footer (contact folder)
+   Footer (contact)
 ------------------------------------------------------------------ */
 .foot {
   max-width: var(--page);
-  margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
   padding: 0 var(--gutter) 2.5rem;
-}
-
-.foot__tab {
-  display: inline-flex;
-  align-items: center;
-  height: 2.6rem;
-  margin-left: 1.5rem;
-  padding: 0 2.4rem 0 1.25rem;
-  background: var(--deep);
-  clip-path: var(--tab-clip);
-  color: var(--white);
-  font-family: var(--mono);
-  font-size: 0.82rem;
-  font-weight: 500;
-}
-
-.foot__body {
-  padding: clamp(1.5rem, 4vw, 3rem);
-  background: var(--deep);
-  border-radius: 1.25rem;
-  box-shadow: 0 0.4rem 0 var(--navy);
-  color: var(--white);
+  text-align: center;
 }
 
 .foot__title {
+  color: var(--blue);
   font-size: clamp(2.4rem, 6vw, 4rem);
 }
 
 .foot__text {
   max-width: 46ch;
-  margin-top: 0.75rem;
+  margin: 0.5rem auto 0;
+  color: var(--muted);
 }
 
 .foot__mail {
@@ -1122,6 +1107,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 0.9rem;
   margin-top: 1.5rem;
 }
@@ -1133,12 +1119,12 @@ button {
 .foot__strip {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
   gap: 0.35rem 1.5rem;
   margin-top: 2.25rem;
   padding-top: 1rem;
-  border-top: 1px solid rgb(255 255 255 / 0.3);
-  color: rgb(255 255 255 / 0.88);
+  border-top: 1.5px solid var(--edge);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 0.8rem;
 }

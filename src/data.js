@@ -4,7 +4,7 @@ export const profile = {
   greeting: 'hello, my name is',
   tagline:
     'I am currently a student studyding Cloud Computing at Sheridan college. I love being able to build web and cloud applications.',
-  role: 'Cloud computing student',
+  role: 'Made w/ Vite + React',
   year: '2026',
   photo: 'assets/headshot.jpg',
   photoAlt: 'Portrait of Alessandra',
@@ -17,6 +17,10 @@ export const profile = {
 
 export const about = {
   greeting: 'Hi! I’m Alessandra',
+  photos: [
+    { image: 'assets/headshot.jpg', alt: 'Portrait of Alessandra', caption: 'Alessandra' },
+    { image: 'assets/portfoliopicture.jpg', alt: 'Second portrait of Alessandra', caption: 'Alessandra' },
+  ],
   paragraphs: [
     'I’m a third-year Bachelor of Computer Science student at Sheridan College, specializing in cloud computing, and I’m looking for a co-op placement. I like building things I can run and show people: serverless APIs on AWS, containerized apps deployed with Docker, Kubernetes and GitHub Actions, and games in Godot and libGDX. I also took part in the Sheridan Datathon, and I enjoy working with hardware like Arduinos.',
     'I like to stay organized, which helps in my roles as Registration Lead at Multisport Canada and VP and Treasurer of the Sheridan SFSA Club. Before that, I mentored elementary students with their homework through Big Brothers Big Sisters. This site is built with React and Vite and deployed with GitHub Actions.',

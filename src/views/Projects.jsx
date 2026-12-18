@@ -11,11 +11,11 @@ const slug = (text) =>
     .replace(/^-|-$/g, '')
 
 export default function Projects() {
-  // The tabs are built from your data: add a project with a new category and a new tab appears.
-  const categories = ['All', ...new Set(projects.map((project) => project.category))]
+   // The tabs are built from your data: add a project with a new category and a new tab appears.
+  const categories = [...new Set(projects.map((project) => project.category))]
   const tabs = categories.map((label) => ({ id: slug(label), label }))
   const [active, setActive] = useState(tabs[0].id)
-  const shown = active === 'all' ? projects : projects.filter((project) => slug(project.category) === active)
+  const shown = projects.filter((project) => slug(project.category) === active)
 
   return (
     <div className="view__inner">
